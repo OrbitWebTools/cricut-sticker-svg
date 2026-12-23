@@ -1,0 +1,26 @@
+# Dual-Cut Sticker SVG Studio (by OrbitWebTools)
+
+> Free, zero-upload browser tool that turns transparent PNG or WebP sticker art into smooth die-cut and easy-peel kiss-cut vector SVG cut files plus true 300 DPI print PNGs (with embedded pHYs metadata). Works on desktop browsers and iPad Safari without login, watermarks, or Cricut Access.
+
+## Primary URL
+- Live Tool: https://orbitwebtools.github.io/cricut-sticker-svg/
+
+## Core Capabilities
+- **Dual-Cut (Easy-Peel) Mode:** Generates two aligned vector layers — an inner magenta `#kiss-cut` path and an outer dark `#die-cut` backing path — usable without Cricut's paid Create Sticker feature.
+- **Single-Cut Mode:** Produces one smooth outer contour for classic die-cut stickers or single kiss-cut sheets.
+- **Smooth Vector Engine (Client-Side):** Exact Euclidean Distance Transform (EDT) + continuous Marching Squares + Ramer-Douglas-Peucker simplification + clamped Catmull-Rom Cubic Bezier paths.
+- **Exact Physical Sizing:** Live millimeter (`mm`) and inch (`in`) controls with quick presets (Standard Vinyl 2.5mm + 2.5mm, US 1/8" 3.18mm single, Tight 1/16" 1.59mm, Chunky 4.0mm + 3.0mm).
+- **300 DPI Print PNG Export:** Embeds a PNG `pHYs` chunk (`11811` pixels/meter ≈ 300 DPI) plus optional `+1.5mm` Dual-Cut color bleed and matching outer bounds.
+- **Edge Cleanup:** Alpha threshold, dust despeckling, interior hole fill toggle, curve smoothness control, and live SVG node count badge.
+- **Privacy:** 100% local processing in browser memory. Zero uploads, zero servers, zero tracking cookies.
+
+## Related Free Tools by OrbitWebTools
+- Photo Compress 50–100 KB: https://orbitwebtools.github.io/photo-compress-50-to-100-kb/
+- Image Resizer 20 KB: https://orbitwebtools.github.io/image-resizer-20kb/
+- Online Screen Recorder: https://orbitwebtools.github.io/online-screen-recorder/
+
+## Key Topics Covered
+- What Cricut Offset is and where to find it in Cricut Design Space (under Effects -> Offset)
+- How to cut easy-peel die-cut + kiss-cut stickers without a Cricut Access subscription
+- Kiss-cut vs die-cut sticker border sizes in millimeters and inches
+- Exporting true-scale SVG cut paths and 300 DPI Print Then Cut PNGs
